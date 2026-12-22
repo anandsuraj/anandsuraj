@@ -32,22 +32,20 @@
 
 ## About
 
-Engineering leader and hands-on backend architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. I work across the full engineering lifecycle: architecture and system design, technology and build-vs-buy decisions, third-party vendor selection, integrations, code contribution, delivery ownership and team leadership.
+Engineering leader and hands-on backend architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. My work spans architecture, system design, technology selection, vendor evaluation, hands-on development, engineering leadership and delivery ownership.
 
-At **Nojoto**, I worked primarily as a Lead Engineer, combining the responsibilities of a technical lead and an engineering manager without stepping away from the code. I led an eight-member team, set technical direction, made architecture and technology choices, evaluated vendors, and contributed directly to critical backend systems. The work went beyond shipping features: it strengthened the platform's scalability, reliability and product capabilities, supported growth to a large creator ecosystem, and contributed to the company's commercial momentum and funding journey.
+At **Nojoto**, my primary role was Lead Engineer. In practice, I also took on many engineering-manager responsibilities: I led an eight-member team, set technical direction, made architecture and technology decisions, evaluated third-party vendors, planned delivery and worked closely with the team on execution. I stayed hands-on with code, reviews and production systems rather than moving away from engineering.
 
-My engineering work has included high-throughput search and discovery, notifications, APIs, media delivery and distributed infrastructure. I bring the same balance of technical depth, practical judgement and ownership to applied AI, including RAG, agentic systems, multimodal workflows and evidence-grounded LLM applications.
+My contribution went beyond individual features such as search, discovery and notifications. I helped build the backend and infrastructure that supported the company's growth, creator ecosystem, monetisation and product roadmap. The work improved the platform's ability to scale, reduced operating costs and strengthened the technical foundation as the business grew and raised funding.
+
+Today, I bring that combination of technical depth, commercial awareness and team leadership to backend architecture and applied AI, including RAG, agentic systems, multimodal workflows and evidence-grounded LLM applications.
 ---
 
 ## Key Achievements
 
-- **Academic distinction (2026):** Completed an **M.Tech in Artificial Intelligence & Machine Learning at BITS Pilani** in November 2026; completed the **GCI World Programme at the University of Tokyo** with Honours, recognised among the **Top 50 Outstanding Students from 25,000+ participants**.
-- **Nojoto platform growth (2019–2025):** Contributed to scaling the platform from **10K to 20M+ users** and **2M+ creators**, reaching **₹12Cr ARR** and supporting its **₹26Cr funding journey**.
-- **Search infrastructure at scale:** Built Elasticsearch infrastructure for **225M+ documents**, achieving **sub-50ms latency** and a **30× performance improvement** for search and discovery.
-- **Engineering leadership:** Received the **Jeff Bezos Award for People & Leadership twice** for engineering impact and team development.
-- **Operational impact:** Reduced infrastructure costs by **30%**, improved system performance by **60%**, and contributed to **70%+ organic traffic growth** through platform and architecture improvements.
-- **Startup advisory:** Advised **50+ startups** on MVP architecture, engineering teams and product delivery.
-- **Published research (2017):** Co-authored an IoT-based solar monitoring system published in **IET Electronics Letters** for work associated with NISE and NIWE · [Read the paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
+- **Academic & global recognition (2026):** Completed the **M.Tech in Artificial Intelligence & Machine Learning (WILP) at BITS Pilani** in **November 2026**; completed the **GCI World Programme at the University of Tokyo** with Honours, recognised among the **Top 50 Outstanding Students from 25,000+ participants**.
+- **Nojoto platform and business impact (2019–2025):** Helped scale the platform from **10K to 20M+ users** and **2M+ creators**, supporting **₹12Cr ARR** and the company's **₹26Cr funding journey**. Built search infrastructure for **225M+ documents** with **sub-50ms latency** and a **30× performance improvement**; contributed to **30% lower infrastructure costs**, **60% better performance** and **70%+ organic traffic growth**. Recognised with the **Jeff Bezos Award for People & Leadership twice**.
+- **Published research (2017):** Co-authored an IoT-based solar monitoring system published in **IET Electronics Letters**, developed for work associated with NISE and NIWE · [Read the paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
 ---
 
 ## Academic Work
@@ -180,24 +178,23 @@ Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewabl
 
 ## Professional Experience
 
-### AI Training Data & Evaluation Engineer (Contract) · Mercor · 2026
+### AI Training & Software Engineering Contributor (Contract) · Mercor · Feb–Nov 2026
 
-- Contributed to AI training-data projects spanning **agentic reinforcement learning** and **agentic software engineering**.
-- Created and executed structured tasks and realistic software workflows used in training and evaluating frontier AI models.
-- Captured and narrated expert-level workflows, then refined submissions against reviewer feedback and automated quality checks.
+- Contributed to AI training projects spanning **agentic reinforcement learning** and **software-engineering/code-agent workflows**, including task creation and baselining.
+- Developed and executed structured software-engineering tasks and realistic coding workflows for model training and evaluation.
+- Refined submissions using project rubrics, reviewer feedback and automated quality checks; also completed end-to-end workflow tasks with technical narration.
 
 ### Lead Engineer · Nojoto · Feb 2019 – Mar 2025
 
-- Helped scale the platform from **10K to 20M+ users** and **2M+ creators**, supporting **₹12Cr ARR** and the company's **₹26Cr funding journey**.
-- Led an **8-member engineering team** while remaining hands-on with architecture, code, technical reviews and production delivery.
-- Built and optimised Elasticsearch search infrastructure for **225M+ documents**, delivering sub-50ms search latency.
-- Owned key backend capabilities across search and discovery, notifications, APIs, media delivery and platform reliability.
-- Drove technology selection, third-party integrations and vendor decisions; reduced infrastructure costs by **30%** and improved system performance by **60%**.
+- Led an **eight-member engineering team**, combining technical leadership and engineering-management responsibilities while remaining hands-on with code and architecture.
+- Owned system design, technology selection, build-vs-buy decisions, third-party vendor evaluation and key integrations.
+- Designed, built and reviewed core backend systems across search and discovery, notifications, APIs, creator experiences and media delivery.
+- Partnered with product and business stakeholders on engineering priorities, delivery planning, reliability, scalability and cost efficiency.
 
 ### Full-Stack Developer · Digital Projects · Jan 2018 – Feb 2019
 
-- Delivered 10+ e-commerce projects with small engineering teams, covering backend development, payment integrations and AWS infrastructure.
-- Provided architecture and implementation consulting to 50+ clients.
+- Delivered e-commerce and web platforms, including backend development, payment integrations and AWS infrastructure.
+- Provided architecture and implementation consulting to **50+ startups and businesses**.
 
 ### Software Engineer · Soreva Energy · Jan 2017 – Dec 2017
 
@@ -209,13 +206,15 @@ Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewabl
 
 **Languages:** Python · JavaScript · PHP
 
-**Backend & application frameworks:** Node.js · Django · FastAPI · Flask · Next.js
+**Backend & web:** Node.js · Django · FastAPI · Flask · Next.js · Tailwind CSS
 
-**AI/ML & GenAI:** RAG · Agentic AI · LangGraph · LangChain · OpenAI · Google Gemini · Hugging Face Transformers · MuRIL · Whisper · EasyOCR · NLI verification · LLM evaluation · Ollama
+**AI/ML & GenAI:** RAG · Agentic AI · Multi-agent systems · LangGraph · LangChain · OpenAI · Google Gemini · Hugging Face Transformers · LLM evaluation · MuRIL · mDeBERTa · Whisper · EasyOCR · NLI verification · Ollama
 
 **Databases, search & vector stores:** PostgreSQL · MySQL · Amazon Aurora · MongoDB · Redis · Elasticsearch · pgvector · ChromaDB · Qdrant · FAISS · Pinecone
 
-**Cloud, infrastructure & delivery:** AWS (EC2, S3, RDS/Aurora, Lambda, API Gateway, MediaConvert) · Azure · Google Cloud (Cloud Run, GKE) · Docker · Kubernetes (EKS/GKE) · Terraform · Apache Kafka · Apache Airflow · Git · GitHub Actions · GitLab CI/CD
+**Cloud & infrastructure:** AWS (EC2, S3, RDS/Aurora, Lambda, API Gateway, MediaConvert) · Microsoft Azure · Google Cloud (Cloud Run, GKE) · Docker · Kubernetes (EKS/GKE) · Terraform · Apache Kafka · Apache Airflow · Prometheus
+
+**Engineering tools & delivery:** Git · GitHub Actions · GitLab CI/CD
 
 **Media & real-time systems:** FFmpeg · HLS streaming · Agora
 ---
