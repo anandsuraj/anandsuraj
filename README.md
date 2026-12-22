@@ -32,18 +32,15 @@
 
 ## About
 
-Engineering leader and hands-on backend architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. I combine deep backend and architecture experience with the ability to lead teams, align technology decisions with business priorities and take products from problem definition through delivery.
+Engineering leader and hands-on backend and AI architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. I hold an **M.Tech in Artificial Intelligence & Machine Learning (WILP) from BITS Pilani**, and completed the **GCI World Programme at the University of Tokyo with Honours**, earning recognition among the **Top 50 students from 25,000+ participants**.
 
-At **Nojoto**, I served primarily as Lead Engineer, leading an eight-member team while staying hands-on with architecture and code. I worked closely with the **CTO and CEO** and cross-functional **product, growth and monetisation teams** to turn business priorities into shipped features, make key technology and vendor decisions, and improve the platform's scalability and operating efficiency. This work supported Nojoto's growth to **20M+ users and 2M+ creators**.
+At **Nojoto**, I served as Lead Engineer, leading an eight-member team while staying hands-on with architecture and code. Working closely with the **CTO, CEO and product, growth and monetisation teams**, I helped translate business priorities into shipped features, made key technology and vendor decisions, and strengthened the platform as it grew to **20M+ users and 2M+ creators**.
 
-At **Mercor**, I worked with globally distributed teams of talented engineers and AI contributors on agentic AI and software-engineering projects, applying practical software development judgement to coding workflows and AI training and evaluation tasks.
-
-I now focus on backend and AI architecture, particularly RAG, agentic systems, multimodal workflows and evidence-grounded LLM applications, while bringing the same emphasis on business outcomes, sound technical decisions and team delivery.
+At **Mercor**, I collaborated with globally distributed engineers and AI contributors on agentic AI and software-engineering projects, bringing practical software development judgement to AI training and evaluation workflows. My work today spans scalable backend systems and applied AI, including RAG, multi-agent architectures, multimodal applications and evidence-grounded LLM systems.
 ---
 
 ## Key Achievements
 
-- **Academic & global recognition (2026):** Completed the **M.Tech in Artificial Intelligence & Machine Learning (WILP) at BITS Pilani** in **November 2026**; completed the **GCI World Programme at the University of Tokyo** with Honours, recognised among the **Top 50 Outstanding Students from 25,000+ participants**.
 - **Nojoto platform and business impact (2019–2025):** Worked with the **CTO, CEO and cross-functional product, growth and monetisation teams** to deliver key platform capabilities and business priorities. Helped scale Nojoto from **10K to 20M+ users** and **2M+ creators**, supporting **₹12Cr ARR** and its **₹26Cr funding journey**. Built search infrastructure for **225M+ documents** with **sub-50ms latency** and a **30× performance improvement**; contributed to **30% lower infrastructure costs**, **60% better performance** and **70%+ organic traffic growth**. Recognised with the **Jeff Bezos Award for People & Leadership twice**.
 - **Project featured in published research (2017):** Contributed to a solar PV monitoring project for NISE and NIWE that was documented in a team-authored paper published in **IET Electronics Letters** · [Read the paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
 ---
