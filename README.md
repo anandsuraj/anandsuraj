@@ -36,7 +36,7 @@ Lead Backend Engineer and AI/ML architect with 10 years of experience delivering
 
 Co-architected Nojoto, India's leading multilingual storytelling platform, scaling it from 10K to 20M+ users and Rs 12Cr ARR. Built Elasticsearch infrastructure handling 225M documents at sub-50ms latency, a 30x performance improvement. Led a team of 8 engineers managing 200K+ daily messages and 50TB of media.
 
-Completed an **M.Tech in Artificial Intelligence & Machine Learning at BITS Pilani in November 2026**. I also completed the **GCI World Programme at the University of Tokyo (April–July 2026)** with Honours, earning recognition among the **Top 50 Outstanding Students from 25,000+ participants**. These experiences connect rigorous AI/ML study and international academic exposure with practical engineering work.
+Completed the **M.Tech in Artificial Intelligence & Machine Learning (WILP) at BITS Pilani in November 2026**. I also completed the **GCI World Programme at the University of Tokyo (April–July 2026)** with Honours, earning recognition among the **Top 50 Outstanding Students from 25,000+ participants**. These experiences connect rigorous AI/ML study and international academic exposure with practical engineering work.
 
 ---
 
@@ -49,7 +49,7 @@ Completed an **M.Tech in Artificial Intelligence & Machine Learning at BITS Pila
 
 - **Scaled Nojoto** from 10K to 20M+ users and 2M+ creators, contributing to a platform that raised Rs 26Cr in funding; recognised by **Google (#WeArePlay)**, **MeitY Top 100 Startups 2022**, and **YourStory Tech30**
 - **Built Elasticsearch infrastructure** for 225M documents delivering sub-50ms latency and 30x performance improvement, powering user and content discovery at scale
-- **Awarded Jeff Bezos Award for People & Leadership** twice, recognizing outstanding impact in engineering and team development
+- **Awarded Jeff Bezos Award for People & Leadership** twice, recognising outstanding impact in engineering and team development
 - **Published IoT research** in IET Electronics Letters: a non-intrusive solar monitoring system for NISE & NIWE, Ministry of New and Renewable Energy · [Read Paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
 - **Advised 50+ startups** on MVP development, engineering team building, and go-to-market strategies
 - **Completed an M.Tech in AI & Machine Learning at BITS Pilani** (November 2026), applying academic research to practical GenAI systems and evaluation.
@@ -60,11 +60,11 @@ Completed an **M.Tech in Artificial Intelligence & Machine Learning at BITS Pila
 
 ## Academic Credentials & Global Recognition
 
-### M.Tech in Artificial Intelligence & Machine Learning — BITS Pilani
+### M.Tech in Artificial Intelligence & Machine Learning (WILP) — BITS Pilani
 
 **Completed: November 2026**
 
-Completed the M.Tech programme in Artificial Intelligence & Machine Learning at **BITS Pilani**. The programme strengthened the theoretical and research foundations behind my applied work in machine learning, NLP, and GenAI systems. My dissertation work includes **NyayaBot**, a multilingual legal-assistance system built around structured retrieval and claim-level citation verification.
+Completed the Work Integrated Learning Programme (WILP) M.Tech in Artificial Intelligence & Machine Learning at **BITS Pilani**. The programme strengthened the theoretical and research foundations behind my applied work in machine learning, NLP, and GenAI systems. My dissertation work includes **NyayaBot**, a multilingual legal-assistance system built around structured retrieval and claim-level citation verification.
 
 ### GCI World Programme — University of Tokyo
 
@@ -84,7 +84,7 @@ Completed the international **GCI World Programme at the University of Tokyo** w
 
 ## Enterprise AI Platforms
 
-Two production-grade GenAI systems architected end-to-end as an M.Tech dissertation at BITS Pilani — not demos or wrappers around off-the-shelf RAG. Each addresses a real problem: hallucinated legal citations in citizen-facing tools, and unverifiable black-box ESG scores in climate finance. Both implement multi-agent pipelines with hallucination-control layers, citation-level grounding verification, and human-in-the-loop governance. Repos are private; architecture deep-dives, measured results, and live walkthroughs available on request.
+Two enterprise-oriented GenAI platforms built around real-world problems: **NyayaBot**, my BITS Pilani M.Tech dissertation, addresses hallucinated legal citations in citizen-facing tools; **TransitionIQ** addresses opaque and difficult-to-audit climate transition risk assessments. Both use multi-agent workflows, evidence-grounding checks, and human-in-the-loop review. Repositories are private; architecture deep-dives, evaluation details, and walkthroughs are available on request.
 
 ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-FF4500?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
