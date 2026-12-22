@@ -32,11 +32,13 @@
 
 ## About
 
-Engineering leader and hands-on backend and AI architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. I hold an **M.Tech in Artificial Intelligence & Machine Learning (WILP) from BITS Pilani**, and completed the **GCI World Programme at the University of Tokyo with Honours**, earning recognition among the **Top 50 students from 25,000+ participants**.
+Engineering leader and hands-on backend and AI architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. I combine backend engineering depth with architecture, technical decision-making and team leadership to deliver products that solve real business problems.
 
-At **Nojoto**, I served as Lead Engineer, leading an eight-member team while staying hands-on with architecture and code. Working closely with the **CTO, CEO and product, growth and monetisation teams**, I helped translate business priorities into shipped features, made key technology and vendor decisions, and strengthened the platform as it grew to **20M+ users and 2M+ creators**.
+At **Nojoto**, I served as Lead Engineer, leading an eight-member team while staying hands-on with architecture and code. Working closely with the CTO, CEO and product, growth and monetisation teams, I helped translate business priorities into shipped features, make technology and vendor decisions, and strengthen the platform as it grew to **20M+ users and 2M+ creators**.
 
-At **Mercor**, I collaborated with globally distributed engineers and AI contributors on agentic AI and software-engineering projects, bringing practical software development judgement to AI training and evaluation workflows. My work today spans scalable backend systems and applied AI, including RAG, multi-agent architectures, multimodal applications and evidence-grounded LLM systems.
+At Mercor, I collaborated with globally distributed engineers and AI contributors on agentic AI and software-engineering projects, bringing practical software development judgement to AI training and evaluation workflows. My work spans scalable backend systems and applied AI, including RAG, multi-agent architectures, multimodal applications and evidence-grounded LLM systems.
+
+I hold an M.Tech in Artificial Intelligence & Machine Learning (WILP) from BITS Pilani and completed the GCI World Programme at the University of Tokyo with Honours, earning recognition among the Top 50 students from 25,000+ participants.
 ---
 
 ## Key Achievements
