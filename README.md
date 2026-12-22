@@ -16,6 +16,18 @@
 
 ---
 
+## Global Recognition — GCI World Programme, University of Tokyo
+
+Selected for the **GCI World Programme at the University of Tokyo (April–July 2026)**, an international programme focused on global collaboration and learning.
+
+- **Honours distinction** for programme performance.
+- Recognised among the **Top 50 Outstanding Students** from a pool of **25,000+ participants**.
+- Selected as one of **17 participants invited to Japan** for the programme's in-person experience.
+
+This recognition reflects academic excellence, cross-cultural collaboration, and the ability to contribute in a highly competitive international cohort.
+
+---
+
 ## Expertise Areas
 
 ![AI Architecture](https://img.shields.io/badge/AI_Architecture-FF6F00?style=flat-square)
