@@ -10,7 +10,7 @@
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@anandsuraj)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:surya13493@gmail.com)
 
-**10+ years** building and scaling backend, distributed and AI-powered systems · **2× Jeff Bezos Award Winner** · **Published IET Researcher**
+**10+ years** building and scaling backend, distributed and AI-powered systems · **2× Jeff Bezos Award Winner** · **Applied AI/ML Architect**
 
 </div>
 
@@ -34,11 +34,9 @@
 
 Engineering leader and hands-on backend architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. I combine deep backend and architecture experience with the ability to lead teams, align technology decisions with business priorities and take products from problem definition through delivery.
 
-At **Nojoto**, I worked primarily as a Lead Engineer, with responsibilities that extended naturally into engineering management. I led an eight-member engineering team while remaining closely involved in design, code reviews and implementation. I worked directly with the **CTO and CEO**, as well as cross-functional teams across **product, growth and monetisation**, to understand business problems, shape priorities and deliver product features that supported user acquisition, creator engagement and revenue goals. I also owned key technical decisions, including architecture, technology selection, build-versus-buy choices, third-party vendors and delivery planning.
+At **Nojoto**, I served primarily as Lead Engineer, leading an eight-member team while staying hands-on with architecture and code. I worked closely with the **CTO and CEO** and cross-functional **product, growth and monetisation teams** to turn business priorities into shipped features, make key technology and vendor decisions, and improve the platform's scalability and operating efficiency. This work supported Nojoto's growth to **20M+ users and 2M+ creators**.
 
-That work went well beyond maintaining backend services. Alongside the team, I helped deliver and scale core capabilities across search and discovery, notifications, creator experiences and monetisation. These contributions strengthened the platform's reliability and ability to scale, improved operating efficiency and supported Nojoto's growth to **20M+ users and 2M+ creators**, its **₹12Cr ARR**, and its wider funding journey.
-
-At **Mercor**, I have collaborated with globally distributed teams of talented engineers and AI contributors on agentic AI and software-engineering projects. This work has involved bringing practical software development judgement to realistic coding workflows and AI training and evaluation tasks.
+At **Mercor**, I worked with globally distributed teams of talented engineers and AI contributors on agentic AI and software-engineering projects, applying practical software development judgement to coding workflows and AI training and evaluation tasks.
 
 I now focus on backend and AI architecture, particularly RAG, agentic systems, multimodal workflows and evidence-grounded LLM applications, while bringing the same emphasis on business outcomes, sound technical decisions and team delivery.
 ---
@@ -47,7 +45,7 @@ I now focus on backend and AI architecture, particularly RAG, agentic systems, m
 
 - **Academic & global recognition (2026):** Completed the **M.Tech in Artificial Intelligence & Machine Learning (WILP) at BITS Pilani** in **November 2026**; completed the **GCI World Programme at the University of Tokyo** with Honours, recognised among the **Top 50 Outstanding Students from 25,000+ participants**.
 - **Nojoto platform and business impact (2019–2025):** Worked with the **CTO, CEO and cross-functional product, growth and monetisation teams** to deliver key platform capabilities and business priorities. Helped scale Nojoto from **10K to 20M+ users** and **2M+ creators**, supporting **₹12Cr ARR** and its **₹26Cr funding journey**. Built search infrastructure for **225M+ documents** with **sub-50ms latency** and a **30× performance improvement**; contributed to **30% lower infrastructure costs**, **60% better performance** and **70%+ organic traffic growth**. Recognised with the **Jeff Bezos Award for People & Leadership twice**.
-- **Published research (2017):** Co-authored an IoT-based solar monitoring system published in **IET Electronics Letters**, developed for work associated with NISE and NIWE · [Read the paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
+- **Project featured in published research (2017):** Contributed to a solar PV monitoring project for NISE and NIWE that was documented in a team-authored paper published in **IET Electronics Letters** · [Read the paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
 ---
 
 ## Academic Work
@@ -170,9 +168,9 @@ An enterprise SaaS platform that automates climate transition risk assessment fo
 
 ## Research
 
-**Solar PV Monitoring System** · Published in IET Electronics Letters (2017)
+**Solar PV Monitoring System** · Project featured in a team-authored paper in IET Electronics Letters (2017)
 
-Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewable Energy) enabling real-time data capture, cloud processing, and automated fault detection for solar photovoltaic installations.
+Contributed to the development of a non-intrusive IoT monitoring system for solar PV installations associated with NISE and NIWE (Ministry of New and Renewable Energy), enabling real-time data capture, cloud processing and automated fault detection. The project was later documented in a paper published by the project team.
 
 [![Read Paper](https://img.shields.io/badge/Read_Paper-IET_Electronics_Letters-003087?style=flat-square&logo=ieee&logoColor=white)](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
 
@@ -201,7 +199,7 @@ Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewabl
 ### Software Engineer · Soreva Energy · Jan 2017 – Dec 2017
 
 - Built a solar monitoring platform for NISE and NIWE under the Ministry of New and Renewable Energy.
-- Developed real-time dashboards and automated anomaly-detection workflows; the work contributed to the IET Electronics Letters publication.
+- Developed real-time dashboards and automated anomaly-detection workflows; the project was later featured in a team-authored paper in IET Electronics Letters.
 ---
 
 ## Technology Stack
