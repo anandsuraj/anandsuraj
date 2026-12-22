@@ -164,16 +164,16 @@ An enterprise SaaS platform that automates climate transition risk assessment fo
 
 > M.Tech AI/ML at BITS Pilani: combining academic foundations with production-ready implementations.
 
+### GCI World Programme — University of Tokyo (April–July 2026)
+
+Completed the international GCI World Programme at the **University of Tokyo** with **Honours**. Recognised among the **Top 50 Outstanding Students** from a pool of **25,000+ participants**.
+
 | Repository | Description |
 |---|---|
 | [**M.Tech AI/ML Journey**](https://github.com/anandsuraj/mtech-ai-ml-journey) | Labs, research notes, and core AI/ML foundations: Statistical ML, Deep Learning, and NLP. |
 | [**Churn Prediction ML Pipeline**](https://github.com/anandsuraj/churn-prediction-ml-pipeline) | End-to-end MLOps pipeline with experiment tracking, model versioning, and API serving using Airflow, DVC, and FastAPI. |
 | [**NLP & Statistical Machine Translation**](https://github.com/anandsuraj/nlp-statistical_machine_translation_with_bLEU_e...) | Implementation of statistical machine translation with BLEU score evaluation. |
 
-
-### GCI World Programme — University of Tokyo (April–July 2026)
-
-Completed the international GCI World Programme at the **University of Tokyo** with **Honours**. Recognised among the **Top 50 Outstanding Students** from a pool of **25,000+ participants**.
 
 ---
 
