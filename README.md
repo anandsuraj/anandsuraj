@@ -10,7 +10,7 @@
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@anandsuraj)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:surya13493@gmail.com)
 
-**9+ years** building high-scale distributed systems · **2x Jeff Bezos Award Winner** · **Published IET Researcher** · **M.Tech AI/ML @ BITS Pilani**
+**10 years** building high-scale distributed systems · **2× Jeff Bezos Award Winner** · **M.Tech AI/ML, BITS Pilani (completed Nov 2026)** · **GCI World Honours, University of Tokyo** · **Published IET Researcher**
 
 </div>
 
@@ -32,11 +32,11 @@
 
 ## About
 
-Lead Backend Engineer with 9+ years of experience delivering production systems across media and entertainment(UGC), SaaS, fintech, e-commerce, and renewable energy. Currently specializing in GenAI-first architectures: RAG pipelines, multi-agent systems, and LLM-powered applications at scale.
+Lead Backend Engineer and AI/ML architect with 10 years of experience delivering production systems across media and entertainment (UGC), SaaS, fintech, e-commerce, and renewable energy. I specialise in GenAI-first architectures, including RAG pipelines, multi-agent systems, and LLM-powered applications at scale.
 
 Co-architected Nojoto, India's leading multilingual storytelling platform, scaling it from 10K to 20M+ users and Rs 12Cr ARR. Built Elasticsearch infrastructure handling 225M documents at sub-50ms latency, a 30x performance improvement. Led a team of 8 engineers managing 200K+ daily messages and 50TB of media.
 
-Pursuing an M.Tech in Artificial Intelligence & Machine Learning at BITS Pilani, bridging academic rigor with hands-on production experience.
+Completed an **M.Tech in Artificial Intelligence & Machine Learning at BITS Pilani in November 2026**. I also completed the **GCI World Programme at the University of Tokyo (April–July 2026)** with Honours, earning recognition among the **Top 50 Outstanding Students from 25,000+ participants**. These experiences connect rigorous AI/ML study and international academic exposure with practical engineering work.
 
 ---
 
@@ -44,14 +44,41 @@ Pursuing an M.Tech in Artificial Intelligence & Machine Learning at BITS Pilani,
 
 [![Jeff Bezos Award](https://img.shields.io/badge/2x_Jeff_Bezos_Award-FF9900?style=flat-square&logo=amazon&logoColor=white)](https://www.linkedin.com/in/anandsuraj/)
 [![IET Published](https://img.shields.io/badge/IET_Published_Researcher-003087?style=flat-square&logo=ieee&logoColor=white)](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
-[![BITS Pilani](https://img.shields.io/badge/M.Tech_AI/ML-BITS_Pilani-0057A8?style=flat-square)](https://www.bits-pilani.ac.in/)
+[![BITS Pilani](https://img.shields.io/badge/M.Tech_AI%2FML-Completed_Nov_2026-0057A8?style=flat-square)](https://www.bits-pilani.ac.in/)
+[![GCI World](https://img.shields.io/badge/GCI_World_Honours-Top_50_of_25K%2B-6A1B9A?style=flat-square)](https://www.u-tokyo.ac.jp/en/)
 
-- **Scaled Nojoto** from 10K to 10M+ users and 2M+ creators, raising Rs 26Cr in funding; recognized by **Google (#WeArePlay)**, **MeitY Top 100 Startups 2022**, and **YourStory Tech30**
+- **Scaled Nojoto** from 10K to 20M+ users and 2M+ creators, contributing to a platform that raised Rs 26Cr in funding; recognised by **Google (#WeArePlay)**, **MeitY Top 100 Startups 2022**, and **YourStory Tech30**
 - **Built Elasticsearch infrastructure** for 225M documents delivering sub-50ms latency and 30x performance improvement, powering user and content discovery at scale
 - **Awarded Jeff Bezos Award for People & Leadership** twice, recognizing outstanding impact in engineering and team development
 - **Published IoT research** in IET Electronics Letters: a non-intrusive solar monitoring system for NISE & NIWE, Ministry of New and Renewable Energy · [Read Paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
 - **Advised 50+ startups** on MVP development, engineering team building, and go-to-market strategies
-- **Reduced infrastructure costs by 30%** while improving performance by 60% through cloud architecture optimization
+- **Completed an M.Tech in AI & Machine Learning at BITS Pilani** (November 2026), applying academic research to practical GenAI systems and evaluation.
+- **Completed the GCI World Programme at the University of Tokyo** (April–July 2026) with Honours; recognised among the **Top 50 Outstanding Students from 25,000+ participants**.
+- **Reduced infrastructure costs by 30%** while improving performance by 60% through cloud architecture optimisation
+
+---
+
+## Academic Credentials & Global Recognition
+
+### M.Tech in Artificial Intelligence & Machine Learning — BITS Pilani
+
+**Completed: November 2026**
+
+Completed the M.Tech programme in Artificial Intelligence & Machine Learning at **BITS Pilani**. The programme strengthened the theoretical and research foundations behind my applied work in machine learning, NLP, and GenAI systems. My dissertation work includes **NyayaBot**, a multilingual legal-assistance system built around structured retrieval and claim-level citation verification.
+
+### GCI World Programme — University of Tokyo
+
+**April–July 2026 · Honours · Top 50 Outstanding Students**
+
+Completed the international **GCI World Programme at the University of Tokyo** with **Honours**. Recognised among the **Top 50 Outstanding Students from 25,000+ participants**. This is a distinct international programme achievement alongside my postgraduate degree, reflecting academic performance in a competitive global cohort.
+
+### Academic Repositories
+
+| Repository | Description |
+|---|---|
+| [**M.Tech AI/ML Journey**](https://github.com/anandsuraj/mtech-ai-ml-journey) | Labs, research notes, and core AI/ML foundations: Statistical ML, Deep Learning, and NLP. |
+| [**Churn Prediction ML Pipeline**](https://github.com/anandsuraj/churn-prediction-ml-pipeline) | End-to-end MLOps pipeline with experiment tracking, model versioning, and API serving using Airflow, DVC, and FastAPI. |
+| [**NLP & Statistical Machine Translation**](https://github.com/anandsuraj/nlp-statistical_machine_translation_with_bLEU_e...) | Implementation of statistical machine translation with BLEU score evaluation. |
 
 ---
 
@@ -160,23 +187,6 @@ An enterprise SaaS platform that automates climate transition risk assessment fo
 
 ---
 
-## Academic Work
-
-> M.Tech AI/ML at BITS Pilani: combining academic foundations with production-ready implementations.
-
-### GCI World Programme — University of Tokyo (April–July 2026)
-
-Completed the international GCI World Programme at the **University of Tokyo** with **Honours**. Recognised among the **Top 50 Outstanding Students** from a pool of **25,000+ participants**.
-
-| Repository | Description |
-|---|---|
-| [**M.Tech AI/ML Journey**](https://github.com/anandsuraj/mtech-ai-ml-journey) | Labs, research notes, and core AI/ML foundations: Statistical ML, Deep Learning, and NLP. |
-| [**Churn Prediction ML Pipeline**](https://github.com/anandsuraj/churn-prediction-ml-pipeline) | End-to-end MLOps pipeline with experiment tracking, model versioning, and API serving using Airflow, DVC, and FastAPI. |
-| [**NLP & Statistical Machine Translation**](https://github.com/anandsuraj/nlp-statistical_machine_translation_with_bLEU_e...) | Implementation of statistical machine translation with BLEU score evaluation. |
-
-
----
-
 ## Research
 
 **Solar PV Monitoring System** · Published in IET Electronics Letters (2017)
@@ -189,9 +199,9 @@ Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewabl
 
 ## Professional Experience
 
-### Lead Engineer · Nojoto · Feb 2019 – Present
+### Lead Engineer · Nojoto · Feb 2019 – Mar 2025
 
-- Scaled platform from **10K to 10M+ users**, 2M+ creators, Rs 12Cr ARR
+- Scaled platform from **10K to 20M+ users**, 2M+ creators, Rs 12Cr ARR
 - Built Elasticsearch infra for **225M documents** with sub-50ms latency (30x improvement)
 - Delivered AI/ML systems for content recommendations, personalization, and moderation
 - Managed team of 8 engineers handling **200K+ daily messages** and **50TB of media**
@@ -254,21 +264,6 @@ Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewabl
 
 ---
 
-## Expertise Areas
-
-![AI Architecture](https://img.shields.io/badge/AI_Architecture-FF6F00?style=flat-square)
-![RAG Systems](https://img.shields.io/badge/RAG_Systems-4285F4?style=flat-square)
-![GenAI Solutions](https://img.shields.io/badge/GenAI_Solutions-0F9D58?style=flat-square)
-![LLM Applications](https://img.shields.io/badge/LLM_Applications-DB4437?style=flat-square)
-![Vector Databases](https://img.shields.io/badge/Vector_Databases-764ABC?style=flat-square)
-![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-2C3E50?style=flat-square)
-![Search Infrastructure](https://img.shields.io/badge/Search_Infrastructure-005571?style=flat-square)
-![MLOps](https://img.shields.io/badge/MLOps-FF6F00?style=flat-square)
-![Technical Leadership](https://img.shields.io/badge/Technical_Leadership-0078D7?style=flat-square)
-![Cloud Architecture](https://img.shields.io/badge/Cloud_Architecture-232F3E?style=flat-square)
-
----
-
 ## Featured Articles
 
 #### System Design & Scale
@@ -285,6 +280,6 @@ Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewabl
 
 <div align="center">
 
-**Gurugram, India** · [surya13493@gmail.com](mailto:surya13493@gmail.com) · [linkedin.com/in/anandsuraj](https://www.linkedin.com/in/anandsuraj/)
+**Prayagraj, India** · [surya13493@gmail.com](mailto:surya13493@gmail.com) · [linkedin.com/in/anandsuraj](https://www.linkedin.com/in/anandsuraj/)
 
 </div>
