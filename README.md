@@ -10,7 +10,7 @@
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@anandsuraj)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:surya13493@gmail.com)
 
-**10 years** building high-scale distributed systems · **2× Jeff Bezos Award Winner** · **M.Tech AI/ML, BITS Pilani (completed Nov 2026)** · **GCI World Honours, University of Tokyo** · **Published IET Researcher**
+**10+ years** building and scaling backend, distributed and AI-powered systems · **2× Jeff Bezos Award Winner** · **Published IET Researcher**
 
 </div>
 
@@ -32,59 +32,40 @@
 
 ## About
 
-Lead Backend Engineer and AI/ML architect with 10 years of experience delivering production systems across media and entertainment (UGC), SaaS, fintech, e-commerce, and renewable energy. I specialise in GenAI-first architectures, including RAG pipelines, multi-agent systems, and LLM-powered applications at scale.
+Engineering leader and hands-on backend architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. I work across the full engineering lifecycle: architecture and system design, technology and build-vs-buy decisions, third-party vendor selection, integrations, code contribution, delivery ownership and team leadership.
 
-Co-architected Nojoto, India's leading multilingual storytelling platform, scaling it from 10K to 20M+ users and Rs 12Cr ARR. Built Elasticsearch infrastructure handling 225M documents at sub-50ms latency, a 30x performance improvement. Led a team of 8 engineers managing 200K+ daily messages and 50TB of media.
+At **Nojoto**, I worked primarily as a Lead Engineer, combining the responsibilities of a technical lead and an engineering manager without stepping away from the code. I led an eight-member team, set technical direction, made architecture and technology choices, evaluated vendors, and contributed directly to critical backend systems. The work went beyond shipping features: it strengthened the platform's scalability, reliability and product capabilities, supported growth to a large creator ecosystem, and contributed to the company's commercial momentum and funding journey.
 
-Completed the **M.Tech in Artificial Intelligence & Machine Learning (WILP) at BITS Pilani in November 2026**. I also completed the **GCI World Programme at the University of Tokyo (April–July 2026)** with Honours, earning recognition among the **Top 50 Outstanding Students from 25,000+ participants**. These experiences connect rigorous AI/ML study and international academic exposure with practical engineering work.
-
+My engineering work has included high-throughput search and discovery, notifications, APIs, media delivery and distributed infrastructure. I bring the same balance of technical depth, practical judgement and ownership to applied AI, including RAG, agentic systems, multimodal workflows and evidence-grounded LLM applications.
 ---
 
 ## Key Achievements
 
-[![Jeff Bezos Award](https://img.shields.io/badge/2x_Jeff_Bezos_Award-FF9900?style=flat-square&logo=amazon&logoColor=white)](https://www.linkedin.com/in/anandsuraj/)
-[![IET Published](https://img.shields.io/badge/IET_Published_Researcher-003087?style=flat-square&logo=ieee&logoColor=white)](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
-[![BITS Pilani](https://img.shields.io/badge/M.Tech_AI%2FML-Completed_Nov_2026-0057A8?style=flat-square)](https://www.bits-pilani.ac.in/)
-[![GCI World](https://img.shields.io/badge/GCI_World_Honours-Top_50_of_25K%2B-6A1B9A?style=flat-square)](https://www.u-tokyo.ac.jp/en/)
-
-- **Scaled Nojoto** from 10K to 20M+ users and 2M+ creators, contributing to a platform that raised Rs 26Cr in funding; recognised by **Google (#WeArePlay)**, **MeitY Top 100 Startups 2022**, and **YourStory Tech30**
-- **Built Elasticsearch infrastructure** for 225M documents delivering sub-50ms latency and 30x performance improvement, powering user and content discovery at scale
-- **Awarded Jeff Bezos Award for People & Leadership** twice, recognising outstanding impact in engineering and team development
-- **Published IoT research** in IET Electronics Letters: a non-intrusive solar monitoring system for NISE & NIWE, Ministry of New and Renewable Energy · [Read Paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
-- **Advised 50+ startups** on MVP development, engineering team building, and go-to-market strategies
-- **Completed an M.Tech in AI & Machine Learning at BITS Pilani** (November 2026), applying academic research to practical GenAI systems and evaluation.
-- **Completed the GCI World Programme at the University of Tokyo** (April–July 2026) with Honours; recognised among the **Top 50 Outstanding Students from 25,000+ participants**.
-- **Reduced infrastructure costs by 30%** while improving performance by 60% through cloud architecture optimisation
-
+- **Academic distinction (2026):** Completed an **M.Tech in Artificial Intelligence & Machine Learning at BITS Pilani** in November 2026; completed the **GCI World Programme at the University of Tokyo** with Honours, recognised among the **Top 50 Outstanding Students from 25,000+ participants**.
+- **Nojoto platform growth (2019–2025):** Contributed to scaling the platform from **10K to 20M+ users** and **2M+ creators**, reaching **₹12Cr ARR** and supporting its **₹26Cr funding journey**.
+- **Search infrastructure at scale:** Built Elasticsearch infrastructure for **225M+ documents**, achieving **sub-50ms latency** and a **30× performance improvement** for search and discovery.
+- **Engineering leadership:** Received the **Jeff Bezos Award for People & Leadership twice** for engineering impact and team development.
+- **Operational impact:** Reduced infrastructure costs by **30%**, improved system performance by **60%**, and contributed to **70%+ organic traffic growth** through platform and architecture improvements.
+- **Startup advisory:** Advised **50+ startups** on MVP architecture, engineering teams and product delivery.
+- **Published research (2017):** Co-authored an IoT-based solar monitoring system published in **IET Electronics Letters** for work associated with NISE and NIWE · [Read the paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
 ---
 
-## Academic Credentials & Global Recognition
+## Academic Work
 
-### M.Tech in Artificial Intelligence & Machine Learning (WILP) — BITS Pilani
-
-**Completed: November 2026**
-
-Completed the Work Integrated Learning Programme (WILP) M.Tech in Artificial Intelligence & Machine Learning at **BITS Pilani**. The programme strengthened the theoretical and research foundations behind my applied work in machine learning, NLP, and GenAI systems. My dissertation work includes **NyayaBot**, a multilingual legal-assistance system built around structured retrieval and claim-level citation verification.
-
-### GCI World Programme — University of Tokyo
-
-**April–July 2026 · Honours · Top 50 Outstanding Students**
-
-Completed the international **GCI World Programme at the University of Tokyo** with **Honours**. Recognised among the **Top 50 Outstanding Students from 25,000+ participants**. This is a distinct international programme achievement alongside my postgraduate degree, reflecting academic performance in a competitive global cohort.
-
-### Academic Repositories
+Selected machine-learning implementations, NLP experiments and applied ML engineering work.
 
 | Repository | Description |
 |---|---|
-| [**M.Tech AI/ML Journey**](https://github.com/anandsuraj/mtech-ai-ml-journey) | Labs, research notes, and core AI/ML foundations: Statistical ML, Deep Learning, and NLP. |
-| [**Churn Prediction ML Pipeline**](https://github.com/anandsuraj/churn-prediction-ml-pipeline) | End-to-end MLOps pipeline with experiment tracking, model versioning, and API serving using Airflow, DVC, and FastAPI. |
-| [**NLP & Statistical Machine Translation**](https://github.com/anandsuraj/nlp-statistical_machine_translation_with_bLEU_e...) | Implementation of statistical machine translation with BLEU score evaluation. |
+| [**M.Tech AI/ML Journey**](https://github.com/anandsuraj/mtech-ai-ml-journey) | Coursework implementations, research notes and foundations across statistical ML, deep learning and NLP. |
+| [**Churn Prediction ML Pipeline**](https://github.com/anandsuraj/churn-prediction-ml-pipeline) | End-to-end ML pipeline with experiment tracking, model versioning and API serving using Airflow, DVC and FastAPI. |
+| [**NLP & Statistical Machine Translation**](https://github.com/anandsuraj/nlp-statistical_machine_translation_with_bLEU_e...) | Statistical machine translation implementation with BLEU-score evaluation. |
+
 
 ---
 
 ## Enterprise AI Platforms
 
-Two enterprise-oriented GenAI platforms built around real-world problems: **NyayaBot**, my BITS Pilani M.Tech dissertation, addresses hallucinated legal citations in citizen-facing tools; **TransitionIQ** addresses opaque and difficult-to-audit climate transition risk assessments. Both use multi-agent workflows, evidence-grounding checks, and human-in-the-loop review. Repositories are private; architecture deep-dives, evaluation details, and walkthroughs are available on request.
+Two enterprise-oriented GenAI platforms built around real-world problems: **NyayaBot** addresses hallucinated legal citations in citizen-facing tools, while **TransitionIQ** makes climate transition risk assessments more transparent and auditable. Both use multi-agent workflows, evidence-grounding checks and human-in-the-loop review. Repositories are private; architecture deep-dives, evaluation details and walkthroughs are available on request.
 
 ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-FF4500?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
@@ -108,7 +89,7 @@ NyayaBot takes a citizen's complaint — written, spoken, photographed, or recor
 | MSME Payment | "payment nahi aaya, 45 din ho gaye" | MSMED Act 2006, §15–16 |
 | Maintenance | "kharcha nahi de rahe" | Hindu Marriage Act 1955, CrPC §125 |
 
-Works in 8 Indian languages across 4 input modes (type, speak, photo, video). Built as an M.Tech dissertation (BITS Pilani) with two original research contributions.
+Works in 8 Indian languages across 4 input modes (type, speak, photo and video), with two research contributions focused on retrieval quality and citation verification.
 
 | Contribution | What it does |
 |---|---|
@@ -199,69 +180,44 @@ Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewabl
 
 ## Professional Experience
 
+### AI Training Data & Evaluation Engineer (Contract) · Mercor · 2026
+
+- Contributed to AI training-data projects spanning **agentic reinforcement learning** and **agentic software engineering**.
+- Created and executed structured tasks and realistic software workflows used in training and evaluating frontier AI models.
+- Captured and narrated expert-level workflows, then refined submissions against reviewer feedback and automated quality checks.
+
 ### Lead Engineer · Nojoto · Feb 2019 – Mar 2025
 
-- Scaled platform from **10K to 20M+ users**, 2M+ creators, Rs 12Cr ARR
-- Built Elasticsearch infra for **225M documents** with sub-50ms latency (30x improvement)
-- Delivered AI/ML systems for content recommendations, personalization, and moderation
-- Managed team of 8 engineers handling **200K+ daily messages** and **50TB of media**
-- Reduced cloud costs 30%, improved performance 60%, grew organic traffic 70%+
-- Awarded **Jeff Bezos Award for People & Leadership** twice
+- Helped scale the platform from **10K to 20M+ users** and **2M+ creators**, supporting **₹12Cr ARR** and the company's **₹26Cr funding journey**.
+- Led an **8-member engineering team** while remaining hands-on with architecture, code, technical reviews and production delivery.
+- Built and optimised Elasticsearch search infrastructure for **225M+ documents**, delivering sub-50ms search latency.
+- Owned key backend capabilities across search and discovery, notifications, APIs, media delivery and platform reliability.
+- Drove technology selection, third-party integrations and vendor decisions; reduced infrastructure costs by **30%** and improved system performance by **60%**.
 
 ### Full-Stack Developer · Digital Projects · Jan 2018 – Feb 2019
 
-- Delivered 10+ e-commerce projects ahead of schedule with a team of 3 to 4 developers
-- Managed payment integrations and AWS infrastructure, improving client revenue by 25%
-- Provided architecture consulting to 50+ clients
+- Delivered 10+ e-commerce projects with small engineering teams, covering backend development, payment integrations and AWS infrastructure.
+- Provided architecture and implementation consulting to 50+ clients.
 
 ### Software Engineer · Soreva Energy · Jan 2017 – Dec 2017
 
-- Built solar monitoring platform for government agencies NISE & NIWE under Ministry of New and Renewable Energy
-- Developed real-time dashboards with automated anomaly detection pipelines
-- Work led to published research in IET Electronics Letters
-
+- Built a solar monitoring platform for NISE and NIWE under the Ministry of New and Renewable Energy.
+- Developed real-time dashboards and automated anomaly-detection workflows; the work contributed to the IET Electronics Letters publication.
 ---
 
 ## Technology Stack
 
-#### Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+**Languages:** Python · JavaScript · PHP
 
-#### AI/ML & GenAI
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-326CE5?style=flat-square&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![RAG Systems](https://img.shields.io/badge/RAG_Systems-FF6F00?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-FF4500?style=flat-square)
-![CrewAI](https://img.shields.io/badge/CrewAI-00C4B4?style=flat-square)
-![Llama](https://img.shields.io/badge/Llama-3B5998?style=flat-square)
-![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-7B2D8B?style=flat-square)
+**Backend & application frameworks:** Node.js · Django · FastAPI · Flask · Next.js
 
-#### Databases & Search
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-E62D2D?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-005BBB?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+**AI/ML & GenAI:** RAG · Agentic AI · LangGraph · LangChain · OpenAI · Google Gemini · Hugging Face Transformers · MuRIL · Whisper · EasyOCR · NLI verification · LLM evaluation · Ollama
 
-#### Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+**Databases, search & vector stores:** PostgreSQL · MySQL · Amazon Aurora · MongoDB · Redis · Elasticsearch · pgvector · ChromaDB · Qdrant · FAISS · Pinecone
 
+**Cloud, infrastructure & delivery:** AWS (EC2, S3, RDS/Aurora, Lambda, API Gateway, MediaConvert) · Azure · Google Cloud (Cloud Run, GKE) · Docker · Kubernetes (EKS/GKE) · Terraform · Apache Kafka · Apache Airflow · Git · GitHub Actions · GitLab CI/CD
+
+**Media & real-time systems:** FFmpeg · HLS streaming · Agora
 ---
 
 ## Featured Articles
