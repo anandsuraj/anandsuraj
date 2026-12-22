@@ -32,19 +32,21 @@
 
 ## About
 
-Engineering leader and hands-on backend architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. My work spans architecture, system design, technology selection, vendor evaluation, hands-on development, engineering leadership and delivery ownership.
+Engineering leader and hands-on backend architect with **10+ years of experience** building and scaling products across media, SaaS, fintech, e-commerce and renewable energy. I combine deep backend and architecture experience with the ability to lead teams, align technology decisions with business priorities and take products from problem definition through delivery.
 
-At **Nojoto**, my primary role was Lead Engineer. In practice, I also took on many engineering-manager responsibilities: I led an eight-member team, set technical direction, made architecture and technology decisions, evaluated third-party vendors, planned delivery and worked closely with the team on execution. I stayed hands-on with code, reviews and production systems rather than moving away from engineering.
+At **Nojoto**, I worked primarily as a Lead Engineer, with responsibilities that extended naturally into engineering management. I led an eight-member engineering team while remaining closely involved in design, code reviews and implementation. I worked directly with the **CTO and CEO**, as well as cross-functional teams across **product, growth and monetisation**, to understand business problems, shape priorities and deliver product features that supported user acquisition, creator engagement and revenue goals. I also owned key technical decisions, including architecture, technology selection, build-versus-buy choices, third-party vendors and delivery planning.
 
-My contribution went beyond individual features such as search, discovery and notifications. I helped build the backend and infrastructure that supported the company's growth, creator ecosystem, monetisation and product roadmap. The work improved the platform's ability to scale, reduced operating costs and strengthened the technical foundation as the business grew and raised funding.
+That work went well beyond maintaining backend services. Alongside the team, I helped deliver and scale core capabilities across search and discovery, notifications, creator experiences and monetisation. These contributions strengthened the platform's reliability and ability to scale, improved operating efficiency and supported Nojoto's growth to **20M+ users and 2M+ creators**, its **₹12Cr ARR**, and its wider funding journey.
 
-Today, I bring that combination of technical depth, commercial awareness and team leadership to backend architecture and applied AI, including RAG, agentic systems, multimodal workflows and evidence-grounded LLM applications.
+At **Mercor**, I have collaborated with globally distributed teams of talented engineers and AI contributors on agentic AI and software-engineering projects. This work has involved bringing practical software development judgement to realistic coding workflows and AI training and evaluation tasks.
+
+I now focus on backend and AI architecture, particularly RAG, agentic systems, multimodal workflows and evidence-grounded LLM applications, while bringing the same emphasis on business outcomes, sound technical decisions and team delivery.
 ---
 
 ## Key Achievements
 
 - **Academic & global recognition (2026):** Completed the **M.Tech in Artificial Intelligence & Machine Learning (WILP) at BITS Pilani** in **November 2026**; completed the **GCI World Programme at the University of Tokyo** with Honours, recognised among the **Top 50 Outstanding Students from 25,000+ participants**.
-- **Nojoto platform and business impact (2019–2025):** Helped scale the platform from **10K to 20M+ users** and **2M+ creators**, supporting **₹12Cr ARR** and the company's **₹26Cr funding journey**. Built search infrastructure for **225M+ documents** with **sub-50ms latency** and a **30× performance improvement**; contributed to **30% lower infrastructure costs**, **60% better performance** and **70%+ organic traffic growth**. Recognised with the **Jeff Bezos Award for People & Leadership twice**.
+- **Nojoto platform and business impact (2019–2025):** Worked with the **CTO, CEO and cross-functional product, growth and monetisation teams** to deliver key platform capabilities and business priorities. Helped scale Nojoto from **10K to 20M+ users** and **2M+ creators**, supporting **₹12Cr ARR** and its **₹26Cr funding journey**. Built search infrastructure for **225M+ documents** with **sub-50ms latency** and a **30× performance improvement**; contributed to **30% lower infrastructure costs**, **60% better performance** and **70%+ organic traffic growth**. Recognised with the **Jeff Bezos Award for People & Leadership twice**.
 - **Published research (2017):** Co-authored an IoT-based solar monitoring system published in **IET Electronics Letters**, developed for work associated with NISE and NIWE · [Read the paper](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/el.2017.0694)
 ---
 
@@ -189,7 +191,7 @@ Non-intrusive IoT system developed for NISE & NIWE (Ministry of New and Renewabl
 - Led an **eight-member engineering team**, combining technical leadership and engineering-management responsibilities while remaining hands-on with code and architecture.
 - Owned system design, technology selection, build-vs-buy decisions, third-party vendor evaluation and key integrations.
 - Designed, built and reviewed core backend systems across search and discovery, notifications, APIs, creator experiences and media delivery.
-- Partnered with product and business stakeholders on engineering priorities, delivery planning, reliability, scalability and cost efficiency.
+- Worked closely with the **CTO and CEO** and cross-functional **product, growth and monetisation teams** to translate business priorities into engineering plans and deliver features supporting acquisition, engagement and revenue.
 
 ### Full-Stack Developer · Digital Projects · Jan 2018 – Feb 2019
 
